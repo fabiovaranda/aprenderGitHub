@@ -5,7 +5,7 @@
 - Instalar o Git no computador e integrar com o VS Code
 - Criar o primeiro repositório
 
-## Compreender o papel base do Git e do GitHub 
+### Compreender o papel base do Git e do GitHub 
 
 No Glossário são apresentados os conceitos de Git e GitHub (vai agora ao Glossário). 
 Essencialmente, o Git faz o registo, o GitHub guarda-o e partilha-o. Podes usar Git sem GitHub, mas não o contrário.
@@ -14,3 +14,19 @@ O Git é útil porque:
  - podes ver o que mudou entre versões e reverter alterações (podes voltar atrás no tempo)
  - é possível criar ramos (branches) para testar novas funcionalidades ou corrigir um bug e, quando estiver funcional, juntas (merge) ao ramo principal (main)
  - cada pessoa pode ter uma cópia completa do histórico no seu computador, podendo fazer commits mesmo sem acesso à internet e sincronizar mais tarde com o GitHub
+
+### Criar conta no GitHub
+1. Entra em [github.com](https://github.com) e cria a tua conta
+2. Escolhe um *username* limpo e profissional — este endereço vai acompanhar os teus projetos e pode dar jeito num portefólio ou numa candidatura para a FCT ou para um futuro emprego
+3. Valida o endereço de email
+
+### Instalar o Git
+1. Descarrega o instalador em [git-scm.com/download/win](https://git-scm.com/download/win) (no Windows).
+2. Avança nas opções por defeito do instalador; ficas com o **Git Bash** e o *Git Credential Manager* prontos a usar.
+
+### Testar no terminal
+Abre o **Git Bash** e verifica a versão instalada:
+
+$ git --version
+
+O resultado deve ser parecido com: *git version 2.56.0.windows.2*

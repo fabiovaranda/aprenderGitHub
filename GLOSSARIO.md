@@ -13,7 +13,12 @@ Os conceitos abaixo encontram-se pela ordem em que vão sendo apresentados ao lo
 
 **Commit** é um ponto de registo ("fotografia") do estado dos ficheiros no repositório local num determinado momento. Pode ter uma mensagem descritiva, autor e data. Cada *commit* fica ligado aos *commits* anteriores, formando o histórico do projeto e permitindo consultar mudanças ou recuar caso surja um problema.
 
-### Como funcionam juntos no dia a dia
+### Como funcionam juntos os 4 conceitos anteriores
 * Criam um *branch* a partir do `main` para trabalhar numa tarefa.
 * Fazem vários *commits* pequenos e claros à medida que avançam.
 * Fazem *merge* desse *branch* no ramo principal quando a tarefa está pronta e testada.
+
+**Bash** é um interpretador de comandos que permite interagir com o computador através de texto no terminal — por exemplo, para navegar entre pastas, gerir ficheiros e executar comandos do Git. No Windows, vem incluído com a instalação do Git através do **Git Bash**, permitindo usar os mesmos comandos habituais do Linux.
+
+**Git Credential Manager** é uma ferramenta que gere e guarda de forma segura as tuas credenciais de autenticação quando o Git comunica com plataformas remotas como o GitHub, GitLab ou Azure DevOps.
+
