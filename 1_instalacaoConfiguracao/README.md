@@ -22,11 +22,20 @@ O Git é útil porque:
 
 ### Instalar o Git
 1. Descarrega o instalador em [git-scm.com/download/win](https://git-scm.com/download/win) (no Windows).
-2. Avança nas opções por defeito do instalador; ficas com o **Git Bash** e o *Git Credential Manager* prontos a usar.
+2. Avança nas opções por defeito do instalador; ficas com o *Git Bash* e o *Git Credential Manager* prontos a usar.
 
 ### Testar no terminal
-Abre o **Git Bash** e verifica a versão instalada:
-
+Abre o *Git Bash* e verifica a versão instalada:
+```Git Bash
 $ git --version
+```
 
 O resultado deve ser parecido com: *git version 2.56.0.windows.2*
+
+### Identificação no Git 
+O Git regista o autor em cada commit. Configura o teu nome e o email da conta GitHub:
+```Git Bash
+git config --global user.name "O Teu Nome"
+git config --global user.email "o.teu.email@exemplo.pt"
+```
+Se preferires não expor o teu email nos commits públicos, podes usar o endereço noreply disponibilizado em Settings → Emails no GitHub.
