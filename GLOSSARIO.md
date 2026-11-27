@@ -1,3 +1,19 @@
 # Glossário
+Os conceitos abaixo encontram-se pela ordem em que vão sendo apresentados ao longo desta formação. 
 
-**Git** é um sistema (programa) de controlo de versões que regista as alterações feitas a ficheiros ao longo do tempo, permitindo guardar "fotografias" do projeto (commits), voltar atrás se algo correr mal e trabalhar em paralelo em diferentes funcionalidades sem estragar o código principal.
+**Git** é um sistema (programa) de controlo de versões que regista as alterações feitas a ficheiros ao longo do tempo, permitindo guardar "fotografias" do projeto, voltar atrás se algo correr mal e trabalhar em paralelo em diferentes funcionalidades sem estragar o código principal.
+
+**GitHub** é uma plataforma na nuvem onde podes alojar repositórios Git remotos, partilhar código e colaborar com outras pessoas. 
+
+**Branch** é um ponteiro para um commit que representa uma linha de desenvolvimento independente dentro do mesmo repositório. Na prática, permite criar um espaço isolado para desenvolver uma funcionalidade ou corrigir um erro sem mexer no ramo principal, mantendo o código estável enquanto se experimenta.
+
+**Main** é o nome padrão do ramo (*branch*) principal de um repositório Git. É onde fica a versão oficial e estável do projeto, servindo de base para criar outros ramos de trabalho e para onde as alterações finalizadas acabam por convergir.
+
+**Merge** é a operação que integra as alterações de um ramo noutro. O Git combina os históricos dos ramos envolvidos e cria um novo commit de merge. 
+
+**Commit** é um ponto de registo ("fotografia") do estado dos ficheiros no repositório local num determinado momento. Pode ter uma mensagem descritiva, autor e data. Cada *commit* fica ligado aos *commits* anteriores, formando o histórico do projeto e permitindo consultar mudanças ou recuar caso surja um problema.
+
+### Como funcionam juntos no dia a dia
+* Criam um *branch* a partir do `main` para trabalhar numa tarefa.
+* Fazem vários *commits* pequenos e claros à medida que avançam.
+* Fazem *merge* desse *branch* no ramo principal quando a tarefa está pronta e testada.
