@@ -39,3 +39,44 @@ git config --global user.name "O Teu Nome"
 git config --global user.email "o.teu.email@exemplo.pt"
 ```
 Se preferires não expor o teu email nos commits públicos, podes usar o endereço noreply disponibilizado em Settings → Emails no GitHub.
+
+### Definir `main` como nome do ramo inicial
+```Git Bash
+git config --global init.defaultBranch main
+```
+
+### Confirmar a configuração 
+```Git Bash
+git config --list
+```
+
+Deves ver, entre outras linhas, o teu nome, email e as opções que definiste:
+```text
+user.name=O Teu Nome
+user.email=o.teu.email@exemplo.pt
+init.defaultbranch=main
+```
+
+Para sair da lista clica em `q`
+
+### Verificação 
+```Git Bash
+git config --global user.name
+git config --global user.email
+```
+
+Confirma que devolvem o teu nome e o teu email.
+
+### Erros comuns 
+- `git: command not found:` normalmente basta fechar e voltar a abrir o terminal depois da instalação. Confirma se o Git ficou bem instalado.
+
+- *Commits* com outro nome ou email: acontece muito em PCs partilhados ou quando se usou um email diferente do da conta GitHub; resolve-se repetindo os comandos `git config --global`.
+
+### Exercício 
+Instala o [Visual Studio Code](https://code.visualstudio.com) e define-o como editor do Git:
+
+```Git Bash
+git config --global core.editor "code --wait"
+```
+
+Para confirmares, corre `git config --global core.editor`.
