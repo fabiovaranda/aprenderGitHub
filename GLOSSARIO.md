@@ -9,9 +9,9 @@ Os conceitos abaixo encontram-se pela ordem em que vão sendo apresentados ao lo
 
 **Main** é o nome padrão do ramo (*branch*) principal de um repositório Git. É onde fica a versão oficial e estável do projeto, servindo de base para criar outros ramos de trabalho e para onde as alterações finalizadas acabam por convergir.
 
-**Merge** é a operação que integra as alterações de um ramo noutro. O Git combina os históricos dos ramos envolvidos e cria um novo commit de merge. 
+**Merge** é a operação que integra as alterações de um ramo noutro. O Git combina os históricos dos ramos envolvidos e normalmente cria um novo commit de merge. 
 
-**Commit** é um ponto de registo ("fotografia") do estado dos ficheiros no repositório local num determinado momento. Pode ter uma mensagem descritiva, autor e data. Cada *commit* fica ligado aos *commits* anteriores, formando o histórico do projeto e permitindo consultar mudanças ou recuar caso surja um problema.
+**Commit** é um ponto de registo ("fotografia") do estado dos ficheiros no repositório local num determinado momento. Tem uma mensagem descritiva, autor e data. Cada *commit* fica ligado aos *commits* anteriores, formando o histórico do projeto e permitindo consultar mudanças ou recuar caso surja um problema.
 
 ### Como funcionam juntos os 4 conceitos anteriores
 * Criam um *branch* a partir do `main` para trabalhar numa tarefa.
