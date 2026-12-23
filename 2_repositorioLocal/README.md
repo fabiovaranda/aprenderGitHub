@@ -217,3 +217,40 @@ Os ficheiros ficam como estavam nesse commit. O Git avisa que estás em *detache
 ```bash
 git switch main
 ```
+
+### Verificação 
+```bash
+git log --oneline
+git status
+```
+
+Confirma que aparecem os teus commits e que o `git status` devolve `nothing to commit, working tree clean`.
+
+
+### Erros comuns 
+- `fatal: not a git repository`: não estás na pasta do repositório ou não fizeste `git init`. Vê onde estás com `pwd` e entra na pasta certa com `cd`.
+
+- `nothing to commit, working tree clean` quando contavas ter alterações: não guardaste o ficheiro no editor ou já fizeste commit de tudo.
+
+- O commit não tem o ficheiro que alteraste: faltou o `git add` antes do `git commit`.
+
+- `fatal: pathspec 'ficheiro' did not match any files`: o nome do ficheiro está errado ou estás na pasta errada. Confirma com `ls` e usa o `Tab` para completar o nome.
+
+- Abriu-se o editor `vim` ao fazer commit: fizeste `git commit` sem o `-m`. Carrega em `Esc`, escreve `:q!` e carrega em Enter. Depois repete com `git commit -m "mensagem"`.
+
+- `warning: ... LF will be replaced by CRLF`: o Windows e o Git marcam o fim das linhas de forma diferente. É só um aviso, podes ignorar.
+
+- O `git status` mostra ficheiros que não são do teu projeto: fizeste `git init` na pasta errada (por exemplo, no Ambiente de Trabalho). Confirma com `pwd`.
+
+- Um ficheiro que devia ser ignorado continua a aparecer: já estava num commit antes de o pores no `.gitignore`.
+
+### Exercício 
+Criar uma página web pessoal e guardar a sua evolução em commits.
+
+1. Copia a pasta [`exercicio/paginaPessoal`](exercicio/paginaPessoal) para fora deste repositório. 
+2. Entra na pasta que copiaste, cria o repositório e faz o primeiro commit com os ficheiros que lá estão.
+3. Escreve o teu nome e a tua turma no `index.html` e faz o segundo commit.
+4. Cria o ficheiro `notas-privadas.txt` com um texto qualquer e um `.gitignore` que o ignore. Confirma com `git status` que as notas não aparecem e faz o terceiro commit, só com o `.gitignore`.
+5. Muda uma cor no `estilo.css`, vê a alteração com `git diff` e faz o quarto commit.
+
+No fim, o `git log --oneline` deve mostrar pelo menos 4 commits com mensagens que explicam o que mudou e o `git status` deve devolver `nothing to commit, working tree clean`.

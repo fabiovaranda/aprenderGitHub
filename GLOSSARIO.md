@@ -27,3 +27,5 @@ Os conceitos abaixo encontram-se pela ordem em que vão sendo apresentados ao lo
 **Staging area** é a zona intermédia onde colocas, com `git add`, as alterações que queres incluir no próximo *commit*. Permite escolher o que gravar, em vez de gravar tudo o que mudou.
 
 **Hash** é o identificador único de cada *commit*, uma sequência de letras e números (por exemplo `3646f15`). Usa-se para indicar ao Git um *commit* específico.
+
+**.gitignore** é um ficheiro onde indicas que ficheiros ou pastas o Git deve ignorar, como notas pessoais, palavras-passe ou ficheiros temporários.
