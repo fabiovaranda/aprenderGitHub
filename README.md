@@ -8,5 +8,5 @@ Antes de mais, é importante referir a existência do ficheiro GLOSSARIO.md. Lá
 
 - [2 - Repositório local](2_repositorioLocal/README.md)
 
-- 3 - ... 
+- [3 - GitHub](3_github/README.md)
 
