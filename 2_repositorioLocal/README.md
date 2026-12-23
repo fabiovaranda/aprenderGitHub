@@ -42,12 +42,12 @@ A staging area serve para escolheres o que gravas. Assim podes gravar só a corr
 Abre o *Git Bash* e cria uma pasta no Ambiente de Trabalho:
 ```bash
 cd ~/Desktop
-mkdir meu-projeto
-cd meu-projeto
+mkdir meuProjeto
+cd meuProjeto
 pwd
 ```
 
-O resultado deve ser parecido com: */c/Users/o-teu-nome/Desktop/meu-projeto*
+O resultado deve ser parecido com: */c/Users/o-teu-nome/Desktop/meuProjeto*
 
 ### Criar o repositório
 ```bash
@@ -56,7 +56,7 @@ git init
 
 Deves ver:
 ```text
-Initialized empty Git repository in /c/Users/o-teu-nome/Desktop/meu-projeto/.git/
+Initialized empty Git repository in /c/Users/o-teu-nome/Desktop/meuProjeto/.git/
 ```
 
 O Git criou a pasta escondida `.git`, onde guarda todo o histórico. Podes vê-la com `ls -a`. Nunca apagues esta pasta nem mexas no que está lá dentro.
@@ -76,3 +76,19 @@ nothing to commit (create/copy files and use "git add" to track)
 
 O `git status` é muito usado. Sempre que tiveres dúvidas sobre o ponto em que estás, corre este comando.
 
+### Criar o primeiro ficheiro
+No VS Code, cria o ficheiro `index.html` dentro da pasta `meuProjeto`:
+```html
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>A minha página</title>
+</head>
+<body>
+  <h1>Olá, mundo!</h1>
+</body>
+</html>
+```
+
+Volta ao *Git Bash* e corre `git status`. O ficheiro aparece em *Untracked files*, ou seja, o Git vê o ficheiro mas ainda não o está a acompanhar.
