@@ -184,3 +184,36 @@ Se fizeste `git add` a um ficheiro por engano, tira-o da staging area sem perder
 ```bash
 git restore --staged index.html
 ```
+
+### Ignorar ficheiros com o `.gitignore`
+Há ficheiros que não devem ir para o repositório: notas pessoais, palavras-passe, ficheiros temporários. Cria o ficheiro `.gitignore` e escreve um ficheiro ou padrão por linha:
+```text
+notas-privadas.txt
+*.log
+tmp/
+```
+
+Testa:
+```bash
+echo "lembrete" > notas-privadas.txt
+git status
+```
+
+Só aparece o `.gitignore`, o `notas-privadas.txt` é ignorado. Faz o commit do `.gitignore`:
+```bash
+git add .gitignore
+git commit -m "Adicionar .gitignore"
+```
+
+Atenção: o `.gitignore` só funciona para ficheiros que ainda não estão em nenhum commit. Por isso cria-o logo no início do projeto.
+
+### Ver uma versão antiga
+Vê o *hash* do commit com `git log --oneline` e depois:
+```bash
+git switch --detach 3646f15
+```
+
+Os ficheiros ficam como estavam nesse commit. O Git avisa que estás em *detached HEAD*: estás só a ver uma versão antiga, não faças alterações aqui. Para voltares à versão atual:
+```bash
+git switch main
+```
