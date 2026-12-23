@@ -92,3 +92,95 @@ No VS Code, cria o ficheiro `index.html` dentro da pasta `meuProjeto`:
 ```
 
 Volta ao *Git Bash* e corre `git status`. O ficheiro aparece em *Untracked files*, ou seja, o Git vê o ficheiro mas ainda não o está a acompanhar.
+
+### Preparar o ficheiro (staging)
+```bash
+git add index.html
+git status
+```
+
+O ficheiro passa a aparecer em *Changes to be committed*. Está na staging area e entra no próximo commit.
+
+### Fazer o primeiro commit
+```bash
+git commit -m "Criar página inicial"
+```
+
+O resultado deve ser parecido com:
+```text
+[main (root-commit) 3646f15] Criar página inicial
+ 1 file changed, 10 insertions(+)
+ create mode 100644 index.html
+```
+
+O `-m` serve para escreveres a mensagem no próprio comando. Se te esqueceres dele, o Git abre um editor de texto (vê os Erros comuns).
+
+### Mensagens de commit
+A mensagem deve dizer o que mudou, de forma curta. Daqui a uns meses vais agradecer, tu e quem trabalhar contigo. 
+A frase tem de fazer sentido com a tua mensagem.
+
+| Evita | Prefere |
+| --- | --- |
+| `alterações` | `Adicionar formulário de contacto` |
+| `asdf` | `Corrigir erro no cálculo do IVA` |
+| `versão final` | `Mudar a cor do cabeçalho para azul` |
+| `corrigi coisas` | `Corrigir link do menu que não funcionava` |
+
+
+### Ver o histórico
+```bash
+git log
+```
+
+```text
+commit 3646f15a24869ba09861529ea1fa7951ba6b7fb4 (HEAD -> main)
+Author: O Teu Nome <o.teu.email@exemplo.pt>
+Date:   Tue Dec 15 21:32:47 2026 +0000
+
+    Criar página inicial
+```
+
+Para ver um commit por linha:
+```bash
+git log --oneline
+```
+
+Se a lista for grande, para sair carrega na tecla `q`
+
+### Alterar o ficheiro e fazer novo commit
+No `index.html`, troca `Olá, mundo!` por `Olá, sou o <o teu nome>!` e guarda. Vê o que mudou:
+```bash
+git diff
+```
+
+```text
+-  <h1>Olá, mundo!</h1>
++  <h1>Olá, sou o Aluno!</h1>
+```
+
+A linha com `-` foi o que saiu e a linha com `+` foi o que entrou. Faz o commit:
+```bash
+git add index.html
+git commit -m "Apresentar o autor na página"
+git log --oneline
+```
+
+```text
+1e6b2cd Apresentar o autor na página
+3646f15 Criar página inicial
+```
+
+Tens dois commits no histórico e podes voltar a qualquer um deles.
+
+### Desfazer alterações que ainda não gravaste
+Para voltares à versão do último commit:
+```bash
+git restore index.html
+```
+
+Atenção: isto apaga as alterações que não gravaste e não as consegues recuperar. Usa primeiro o `git diff` para teres a certeza.
+
+Se fizeste `git add` a um ficheiro por engano, tira-o da staging area sem perder o trabalho:
+```bash
+git restore --staged index.html
+```
