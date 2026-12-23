@@ -22,3 +22,4 @@ Os conceitos abaixo encontram-se pela ordem em que vão sendo apresentados ao lo
 
 **Git Credential Manager** é uma ferramenta que gere e guarda de forma segura as tuas credenciais de autenticação quando o Git comunica com plataformas remotas como o GitHub, GitLab ou Azure DevOps.
 
+**Repositório** é a pasta de um projeto acompanhada pelo Git. Além dos teus ficheiros, tem uma pasta escondida `.git` onde fica guardado todo o histórico de *commits*. Pode existir só no teu computador (repositório local) ou também no GitHub (repositório remoto).

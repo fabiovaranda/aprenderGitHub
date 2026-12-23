@@ -4,5 +4,6 @@ Antes de mais, é importante referir a existência do ficheiro GLOSSARIO.md. Lá
 
 Índice
 [1 - Instalação e configuração](1_instalacaoConfiguracao/README.md)
-2 - ... 
+[2 - Repositório local](2_repositorioLocal/README.md)
+3 - ... 
 
