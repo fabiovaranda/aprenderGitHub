@@ -72,3 +72,81 @@ origin	https://github.com/o-teu-utilizador/pagina-pessoal.git (push)
 
 Essencialmente, acabaste de informar o Git de que o repositório remoto, a que vou chamar `origin`, está nesse endereço.
 
+
+### 3. Enviar os commits (PUSH)
+
+```bash
+git push -u origin main
+```
+
+Na primeira vez, o Windows abre uma janela do browser para iniciares sessão no GitHub e autorizares o Git. Faz o login e autoriza. Esta autorização fica guardada no computador.
+
+> **Computador partilhado?** Se estás num computador da escola, as tuas credenciais ficam guardadas nele. Segue os 4 passos seguintes:
+
+1. Remover credenciais HTTPS
+```bash 
+printf "protocol=https\nhost=github.com\n" | git credential-manager reject
+```
+2. Limpar o ssh-agent (se usaste chaves SSH)
+```bash 
+ssh-add -D
+```
+
+3. Remover identidade global (opcional, mas recomendado)
+```bash 
+git config --global --unset user.name
+git config --global --unset user.email
+```
+
+4. Fecho da sessão no PC da escola
+• Faz logout do browser (GitHub/GitLab/SSO) e limpa a pasta local do projeto se contiver .env, tokens ou ficheiros temporários.
+• Confirma se o credential.helper global não ficou apontado para um ficheiro local com credenciais em texto limpo (~/.git-credentials); se existir, apaga-o.
+
+Depois deves ver algo como:
+
+```text
+Enumerating objects: 12, done.
+Counting objects: 100% (12/12), done.
+Writing objects: 100% (12/12), 1.85 KiB | 1.85 MiB/s, done.
+Total 12 (delta 2), reused 0 (delta 0), pack-reused 0
+To https://github.com/o-teu-utilizador/pagina-pessoal.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+```
+
+O `-u` diz ao Git para se lembrar de que o teu `main` está ligado ao `origin/main`. Só precisas dele da primeira vez. Nas seguintes basta `git push`.
+
+### 4. Ver o resultado no GitHub
+
+Atualiza a página do repositório no browser. Consegues ver os teus ficheiros o número de commits, consegues também aceder ao histórico, tal como na instrução `git log`.
+
+### 5. Trazer alterações do GitHub (PULL)
+
+O GitHub também permite editar ficheiros. Vamos simular uma alteração:
+
+1. No GitHub, abre o ficheiro `index.html` e clica no ícone do lápis (**Edit this file**).
+2. Muda uma palavra qualquer.
+3. Clica em **Commit changes…**, escreve uma mensagem e confirma.
+
+O teu computador não sabe disto. Para trazer a alteração:
+
+```bash
+git pull
+```
+
+```text
+remote: Enumerating objects: 5, done.
+remote: Counting objects: 100% (5/5), done.
+From https://github.com/o-teu-utilizador/pagina-pessoal
+   1e6b2cd..9a3c4f1  main       -> origin/main
+Updating 1e6b2cd..9a3c4f1
+Fast-forward
+ index.html | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+```
+
+Confirma com `git log --oneline`: o commit feito no GitHub já lá está.
+
+> **Importante:** faz `git pull` **antes** de começares a trabalhar e `git push` **depois** de gravares commits. Assim evitas a maior parte dos problemas.
+
+
