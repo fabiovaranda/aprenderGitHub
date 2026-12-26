@@ -1,4 +1,4 @@
-# Nível 3: GitHub
+# 3 - GitHub
 ## Objetivos
 
 - criar um repositório no GitHub e ligá-lo ao teu projeto local (`git remote add`)

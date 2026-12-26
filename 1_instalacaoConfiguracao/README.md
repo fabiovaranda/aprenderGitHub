@@ -1,4 +1,4 @@
-#1 - Instalação e configuração
+# 1 - Instalação e configuração
 ## Objetivos 
 
 - Compreender o papel base do Git e do GitHub 
