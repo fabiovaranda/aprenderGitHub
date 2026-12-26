@@ -149,4 +149,78 @@ Confirma com `git log --oneline`: o commit feito no GitHub já lá está.
 
 > **Importante:** faz `git pull` **antes** de começares a trabalhar e `git push` **depois** de gravares commits. Assim evitas a maior parte dos problemas.
 
+### 6. Clonar um repositório
 
+Para copiar um repositório que já está no GitHub, usa `git clone`. Fá-lo fora de qualquer outra pasta com `.git`:
+
+```bash
+cd ~/Desktop
+git clone https://github.com/o-teu-utilizador/pagina-pessoal.git copia-pagina
+cd copia-pagina
+git log --oneline
+```
+
+Ficas com uma cópia completa, com o mesmo histórico e já ligada ao `origin`. O último argumento (`copia-pagina`) é o nome da pasta nova. Se o omitires, o Git usa o nome do repositório.
+
+```bash
+git status
+```
+
+```text
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+```
+
+### 7. Escrever um README em Markdown
+
+O `README.md` é a primeira coisa que alguém vê quando abre o teu repositório. O GitHub mostra-o formatado. O formato chama-se **Markdown**:
+
+| Escreves | Resultado |
+| --- | --- |
+| `# Título` | Título grande |
+| `## Subtítulo` | Subtítulo |
+| `**negrito**` | **negrito** |
+| `*itálico*` | *itálico* |
+| `- item` | Lista com marcas |
+| `1. item` | Lista numerada |
+| `` `código` `` | `código` numa linha |
+| três acentos graves antes e depois do código, cada um na sua linha | Bloco de código |
+| `[texto](https://exemplo.pt)` | Link |
+| `![descrição](imagem.png)` | Imagem |
+
+Um bom README de projeto responde a quatro perguntas: **o que é**, **como se usa**, **que tecnologias usa** e **quem o fez**. 
+
+### 8. Cuidado com o que publicas
+
+Um repositório público pode ser lido por qualquer pessoa, incluindo futuros empregadores, e **tudo o que lá entrou fica no histórico**, mesmo que apagues depois.
+
+**Nunca publiques:**
+
+- palavras-passe, chaves de API, tokens ou ficheiros `.env`;
+- daduos pessoais teus ou de otras pessoas (moradas, telefones, fotografias de colegas);
+- trabalhos de outras pessoas sem autorização.
+
+**Pensa antes de publicar:**
+
+- O teu nome de utilizador é visível. Escolhe um que não te importes de mostrar a uma empresa.
+- Se és menor, combina com o teu professor e com o teu encarregado de educação o que fica público. Podes usar repositórios **Private**.
+- Usa o `.gitignore` desde o primeiro commit.
+
+## Exercício
+
+Vais publicar o projeto `pagina-pessoal` no GitHub, com um README, e confirmar que consegues recuperá-lo.
+
+1. Cria o repositório `pagina-pessoal` no GitHub (vazio) e liga-o ao teu projeto local.
+2. Faz o primeiro `git push -u origin main`.
+3. Cria um `README.md` na pasta do projeto, com base no [modelo](exercicio/modelo-readme.md), a descrever a tua página. Faz commit e push.
+4. No GitHub, edita o README (muda uma frase) e faz commit lá. De volta ao teu computador, faz `git pull` para trazer a alteração.
+5. Clona o repositório para outra pasta, com `git clone`, e confirma que o histórico é o mesmo.
+   
+**Como verificar:**
+
+- O repositório aparece na tua página de perfil do GitHub com o README formatado.
+- No GitHub, o número de commits é pelo menos 6 (os 4 do nível 2, o README e a edição feita no site).
+- `git log --oneline` na pasta clonada mostra os mesmos commits que na original.
+- `git status` na pasta original diz `Your branch is up to date with 'origin/main'.`
