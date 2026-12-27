@@ -1,12 +1,12 @@
 # 4 - Ramos / Branch
 ## Objetivos
 
-- [ ] explicar o que é um ramo e porque se trabalha em ramos e não diretamente no `main`
-- [ ] criar um ramo e mudar entre ramos (`git branch`, `git switch`)
-- [ ] juntar o trabalho de um ramo noutro (`git merge`)
-- [ ] ler as marcas de um conflito
-- [ ] ver o histórico de ramos desenhado (`git log --graph`)
-- [ ] enviar um ramo para o GitHub
+- explicar o que é um ramo e porque se trabalha em ramos e não diretamente no `main`
+- criar um ramo e mudar entre ramos (`git branch`, `git switch`)
+- juntar o trabalho de um ramo noutro (`git merge`)
+- ler as marcas de um conflito
+- ver o histórico de ramos desenhado (`git log --graph`)
+- enviar um ramo para o GitHub
 
 ## Requisitos
 Vais usar o teu projeto `pagina-pessoal`, com o histórico dos níveis anteriores e já ligado ao GitHub.
@@ -298,53 +298,16 @@ Na página do repositório, o GitHub mostra uma faixa amarela a oferecer **Compa
 
 ## Exercício
 
-Resolve um conflito num cenário preparado.
+Usa o repositório local pagina-pessoal que já criaste e ligaste ao GitHub no exercício anterior.
 
-1. Copia os dois ficheiros da pasta [`exercicio`](exercicio), `preparar-conflito.sh` e `verificar-conflito.sh`, para o teu Ambiente de Trabalho (fora de qualquer repositório).
+1. Garante que estás no ramo main atualizado (git checkout main e git pull) e cria um novo ramo chamado feature/contacto (git checkout -b feature/contacto).
+   
+2. Adiciona uma secção simples de contacto (por exemplo, e-mail ou redes) no index.html, faz commit e envia o ramo para o GitHub (git push -u origin feature/contacto).
+   
+3. Volta ao ramo main (git checkout main) e cria outro ramo chamado estilo/cartao (git checkout -b estilo/cartao).
+   
+4. Altera o espaçamento ou o arredondamento de um bloco no estilo.css, faz commit e envia para o GitHub (git push -u origin estilo/cartao).
 
-2. No Git Bash, a partir do Ambiente de Trabalho, corre:
-   ```bash
-   cd ~/Desktop
-   bash preparar-conflito.sh
-   cd exercicio-conflito
-   ```
-   Foi criada uma ementa da cantina com três ramos: `main`, `ana` e `rui`. A Ana e o Rui mudaram ambos o prato de terça-feira, e o Rui mudou também a quinta-feira.
+5. Faz merge de feature/contacto para main (git merge feature/contacto) e faz git push.
 
-3. Vê o estado: `git branch` e `git log --oneline --graph --all`.
-4. No `main`, junta o ramo `ana` com `git merge ana`.
-
-5. Junta agora o ramo `rui` com `git merge rui`. Vai dar conflito.
-
-6. Resolve-o: a terça-feira fica com **o prato da Ana (Frango assado)** e a quinta-feira com **o prato do Rui (Feijoada)**. Não deixes nenhuma marca de conflito no ficheiro.
-
-7. Faz `git add` e `git commit`.
-
-8. Apaga os ramos `ana` e `rui`.
-
-9. Confirma com o verificador, ainda dentro da pasta `exercicio-conflito`:
-   ```bash
-   bash ../verificar-conflito.sh
-   ```
-
-**Como verificar:**
-
-- O verificador mostra `Parabéns! Resolveste o conflito. (7/7)`.
-
-- `git log --oneline --graph` mostra o caminho a abrir e a fechar, e um commit de merge no topo.
-
-- `cat ementa.txt` mostra uma só linha de terça-feira (`Terça: Frango assado`) e `Quinta: Feijoada`.
-
-Depois de `git merge rui`, o `ementa.txt` tem esta forma:
-
-```text
-Segunda: Arroz de pato
-<<<<<<< HEAD
-Terça: Frango assado
-=======
-Terça: Lasanha
->>>>>>> rui
-Quarta: Massa à bolonhesa
-Quinta: Feijoada
-```
-
-Repara que a quinta-feira (que só o Rui mudou) o Git já juntou sozinho. Só a terça-feira precisa da tua decisão. Apaga as três marcas e a linha `Terça: Lasanha`, e fica com `Terça: Frango assado`.
+6. Faz merge de estilo/cartao para main, faz git push e confirma com git branch -a e git log --graph --oneline --all que ambos os ramos ficaram integrados.
