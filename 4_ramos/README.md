@@ -300,14 +300,14 @@ Na página do repositório, o GitHub mostra uma faixa amarela a oferecer **Compa
 
 Usa o repositório local pagina-pessoal que já criaste e ligaste ao GitHub no exercício anterior.
 
-1. Garante que estás no ramo main atualizado (git checkout main e git pull) e cria um novo ramo chamado feature/contacto (git checkout -b feature/contacto).
+1. Garante que estás no ramo main atualizado e cria um novo ramo chamado feature/contacto.
    
-2. Adiciona uma secção simples de contacto (por exemplo, e-mail ou redes) no index.html, faz commit e envia o ramo para o GitHub (git push -u origin feature/contacto).
+2. Adiciona uma secção simples de contacto (por exemplo, e-mail ou redes) no index.html, faz commit e envia o ramo para o GitHub.
    
-3. Volta ao ramo main (git checkout main) e cria outro ramo chamado estilo/cartao (git checkout -b estilo/cartao).
+3. Volta ao ramo main e cria outro ramo chamado estilo/cartao.
    
-4. Altera o espaçamento ou o arredondamento de um bloco no estilo.css, faz commit e envia para o GitHub (git push -u origin estilo/cartao).
+4. Altera o espaçamento ou o arredondamento de um bloco no estilo.css, faz commit e envia para o GitHub.
 
-5. Faz merge de feature/contacto para main (git merge feature/contacto) e faz git push.
+5. Faz merge de feature/contacto para main e faz `git push`.
 
-6. Faz merge de estilo/cartao para main, faz git push e confirma com git branch -a e git log --graph --oneline --all que ambos os ramos ficaram integrados.
+6. Faz merge de estilo/cartao para main, faz `git push` e confirma com `git branch -a` e `git log --graph --oneline --all` que ambos os ramos ficaram integrados.
