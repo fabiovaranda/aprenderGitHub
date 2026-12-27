@@ -10,3 +10,6 @@ Antes de mais, é importante referir a existência do ficheiro GLOSSARIO.md. Lá
 
 - [3 - GitHub](3_github/README.md)
 
+- [4 - Ramos / Branches](4_ramos/README.md)
+  
+- [5 - Colaboração](5_colaboracao/README.md)
