@@ -334,9 +334,6 @@ Resolve um conflito num cenário preparado.
 
 - `cat ementa.txt` mostra uma só linha de terça-feira (`Terça: Frango assado`) e `Quinta: Feijoada`.
 
-<details>
-<summary>Preciso de uma pista</summary>
-
 Depois de `git merge rui`, o `ementa.txt` tem esta forma:
 
 ```text
@@ -351,5 +348,3 @@ Quinta: Feijoada
 ```
 
 Repara que a quinta-feira (que só o Rui mudou) o Git já juntou sozinho. Só a terça-feira precisa da tua decisão. Apaga as três marcas e a linha `Terça: Lasanha`, e fica com `Terça: Frango assado`.
-
-</details>
