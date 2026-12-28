@@ -29,9 +29,7 @@ Num projeto de outra pessoa ou equipa, não podes enviar alterações diretament
  Revisão e conversa  ──►  5. merge pelo responsável do projeto
 ```
 
-Dois nomes de remotos vão aparecer:
-
-| Nome | É... |
+| Conceitos |  |
 | --- | --- |
 | `origin` | o **teu fork**, onde podes fazer push |
 | `upstream` | o repositório **original**, onde só consegues ler |
@@ -192,7 +190,7 @@ git branch -d adicionar-o-meu-nome
 git push origin --delete adicionar-o-meu-nome
 ```
 
-> **Hábito a criar:** antes de começares qualquer alteração nova, sincroniza o fork e cria o ramo a partir de um `main` atualizado.
+> Antes de começares qualquer alteração nova, sincroniza o fork e cria o ramo a partir de um `main` atualizado.
 
 ### 11. Usar issues
 
@@ -206,7 +204,7 @@ Para ligar um pull request a uma issue, escreve na descrição do PR `Closes #12
 
 ## Exercício
 
-No repositório de treino.** Segue os passos 1 a 7 com o `aprenderGitHub-colaboracao`: fork, clone, ramo, acrescenta os teus dados, push e pull request. Depois revê o pull request de **dois** colegas (passo 8). Se aparecer um conflito, resolve-o (passo 9).
+Segue os passos 1 a 7 partir do repositório `aprenderGitHub-colaboracao`: fork, clone, ramo, acrescenta os teus dados, push e pull request. Depois revê o pull request de dois colegas (passo 8). Se aparecer um conflito, resolve-o (passo 9).
 
 **Como verificar:**
 
