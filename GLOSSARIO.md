@@ -30,12 +30,36 @@ Os conceitos abaixo encontram-se pela ordem em que vão sendo apresentados ao lo
 
 **.gitignore** é um ficheiro onde indicas que ficheiros ou pastas o Git deve ignorar, como notas pessoais, palavras-passe ou ficheiros temporários.
 
-**Markdown** Linguagem simples para formatar texto (títulos, listas, negrito, links) usada nos ficheiros `.md`. 
+**Markdown** é uma linguagem simples para formatar texto (títulos, listas, negrito, links) usada nos ficheiros `.md`. 
 
-**.env** ficheiro de texto simples usado para guardar variáveis de ambiente de um projeto, normalmente configurações sensíveis (chaves de API, passwords de base de dados, tokens, ...)
+**.env** é um ficheiro de texto simples usado para guardar variáveis de ambiente de um projeto, normalmente configurações sensíveis (chaves de API, passwords de base de dados, tokens, ...). Nunca deve ser publicado.
 
-**Fork:** cópia de um repositório para a tua conta do GitHub. Podes fazer nela o que quiseres.
+**Fork:** é uma cópia de um repositório para a tua conta do GitHub. Podes fazer nela o que quiseres.
 
-**Pull request (PR):** um pedido a dizer "fiz estas alterações, queres juntá-las?". É também o sítio onde os colegas **revêem** o trabalho e comentam antes de ele entrar.
+**Pull request (PR):** é um pedido a dizer "fiz estas alterações, queres juntá-las?". É também o sítio onde os colegas revêem e comentam o trabalho antes de ele ser integrado.
 
-**Issue:** uma conversa sobre uma tarefa, um erro ou uma ideia, antes ou independente de qualquer código.
+**Issue:** é o registo de uma tarefa, de um erro ou de uma ideia associado a um repositório, usado para o discutir e acompanhar.
+
+**Área de trabalho (working tree)** são os ficheiros do projeto tal como estão na pasta, incluindo as alterações que ainda não gravaste. Quando não há nada por gravar, o git status indica working tree clean.
+
+**Diff** é a comparação, linha a linha, entre duas versões de um ficheiro. O comando git diff mostra as alterações que ainda não estão na staging area.
+
+**HEAD** indica o commit em que estás neste momento. Normalmente aponta para o último commit do ramo atual. Quando consultas um commit antigo, o Git avisa que estás em detached HEAD: podes ver essa versão, mas não deves fazer alterações.
+
+**Origin** é o nome que o Git dá, por norma, ao repositório remoto a que o teu repositório local está ligado. O origin/main é o ramo main desse repositório remoto.
+
+**Clone** copia um repositório do GitHub para o teu computador, com todo o histórico, e deixa-o ligado ao origin (git clone).
+
+**Push** envia os teus commits para o repositório remoto (git push).
+
+**Pull** traz para o teu repositório local os commits que estão no repositório remoto e que ainda não tens (git pull). 
+
+**Fetch** vai buscar ao repositório remoto os commits novos, sem os juntar ao teu trabalho (git fetch).
+
+**README** é o ficheiro de apresentação de um projeto, escrito em Markdown. O GitHub mostra-o na página principal do repositório e deve indicar o que o projeto é, como se usa, que tecnologias utiliza e quem o fez.
+
+**Fast-forward** é o tipo de merge mais simples. O main não mudou desde que criaste o ramo, por isso o Git limita-se a avançar o main até onde o ramo chegou. Não cria nenhum commit novo.
+
+**Merge commit** é o commit criado quando o main e o ramo avançaram ambos. Junta os dois caminhos do histórico.
+
+**Upstream** é o nome habitual do repositório original de que fizeste fork, onde normalmente só tens permissão de leitura. Não se confunde com o origin, que é o teu fork.

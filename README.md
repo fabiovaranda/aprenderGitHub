@@ -14,7 +14,7 @@ Antes de mais, é importante referir a existência do ficheiro GLOSSARIO.md. Lá
   
 - [5 - Colaboração](5_colaboracao/README.md)
 
-> Preferes botões a comandos? Vê o [Anexo A - GitHub Desktop](../ANEXO_A_GitHubDesktop.md).
+> Preferes botões a comandos? Vê o [Anexo A - GitHub Desktop](ANEXO_A_GitHubDesktop.md).
 
 ## Contribuir
 
