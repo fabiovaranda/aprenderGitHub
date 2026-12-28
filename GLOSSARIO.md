@@ -33,3 +33,9 @@ Os conceitos abaixo encontram-se pela ordem em que vão sendo apresentados ao lo
 **Markdown** Linguagem simples para formatar texto (títulos, listas, negrito, links) usada nos ficheiros `.md`. 
 
 **.env** ficheiro de texto simples usado para guardar variáveis de ambiente de um projeto, normalmente configurações sensíveis (chaves de API, passwords de base de dados, tokens, ...)
+
+**Fork:** cópia de um repositório para a tua conta do GitHub. Podes fazer nela o que quiseres.
+
+**Pull request (PR):** um pedido a dizer "fiz estas alterações, queres juntá-las?". É também o sítio onde os colegas **revêem** o trabalho e comentam antes de ele entrar.
+
+**Issue:** uma conversa sobre uma tarefa, um erro ou uma ideia, antes ou independente de qualquer código.
