@@ -26,7 +26,7 @@ Obrigado por quereres melhorar este manual. Qualquer pessoa pode contribuir: alu
 
 - Escreve em português europeu, com um tom simples e direto.
 - Segue a estrutura do [modelo de nível](_modelo-nivel.md).
-- Nos nomes de pastas e ficheiros usa letras minúsculas, sem acentos e sem espaços.
+- Nos nomes de pastas e ficheiros não uses acentos nem espaços.
 - Mostra sempre o resultado que o aluno deve ver no terminal.
 - Não incluas informação pessoal (nomes de utilizador de colegas, emails, palavras-passe) nos exemplos ou nas imagens.
 

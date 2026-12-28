@@ -247,10 +247,13 @@ Confirma que aparecem os teus commits e que o `git status` devolve `nothing to c
 ### Exercício 
 Criar uma página web pessoal e guardar a sua evolução em commits.
 
-1. Copia a pasta [`exercicio/paginaPessoal`](exercicio/paginaPessoal) para fora deste repositório. 
-2. Entra na pasta que copiaste, cria o repositório e faz o primeiro commit com os ficheiros que lá estão.
-3. Escreve o teu nome e a tua turma no `index.html` e faz o segundo commit.
-4. Cria o ficheiro `notas-privadas.txt` com um texto qualquer e um `.gitignore` que o ignore. Confirma com `git status` que as notas não aparecem e faz o terceiro commit, só com o `.gitignore`.
-5. Muda uma cor no `estilo.css`, vê a alteração com `git diff` e faz o quarto commit.
+1. Abre a página principal do repositório, não uma pasta.
+2. Clica em Code → Download ZIP.
+3. Extrai o ZIP.
+4. Usa a pasta 2_repositorioLocal/exercicio/paginaPessoal para o exercício.
+5. Entra na pasta que copiaste, cria o repositório e faz o primeiro commit com os ficheiros que lá estão.
+6. Escreve o teu nome e a tua turma no `index.html` e faz o segundo commit.
+7. Cria o ficheiro `notas-privadas.txt` com um texto qualquer e um `.gitignore` que o ignore. Confirma com `git status` que as notas não aparecem e faz o terceiro commit, só com o `.gitignore`.
+8. Muda uma cor no `estilo.css`, vê a alteração com `git diff` e faz o quarto commit.
 
 No fim, o `git log --oneline` deve mostrar pelo menos 4 commits com mensagens que explicam o que mudou e o `git status` deve devolver `nothing to commit, working tree clean`.
